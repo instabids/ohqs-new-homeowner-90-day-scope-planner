@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-title: "ohqs-new-homeowner-90-day-scope-planner: Offline New Homeowner 90-Day Priority Maintenance & Bid-Scope Planner Studio (OHQS v1.13.0)"
+title: "ohqs-new-homeowner-90-day-scope-planner: Offline New Homeowner 90-Day Priority Maintenance & Bid-Scope Planner Studio (OHQS v1.14.0)"
 message: "If you use this planner or bundled OHQS data in homeowner guides, real-estate onboarding, or research, please cite it as below."
 type: software
-version: "1.1.0"
+version: "1.2.0"
 date-released: "2026-12-28"
 license: MIT
 repository-code: "https://github.com/instabids/ohqs-new-homeowner-90-day-scope-planner"
