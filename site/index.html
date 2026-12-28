@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>New Homeowner 90-Day Priority Maintenance &amp; Bid-Scope Planner Studio — OHQS v1.11.2</title>
-  <meta name="description" content="Offline-first, zero-cookie New Homeowner 90-Day Priority Maintenance &amp; Bid-Scope Planner Studio powered by Open Home Quote Standard (OHQS) v1.11.2 (59 trade packs, 75 municipal permit overlays).">
+  <title>New Homeowner 90-Day Priority Maintenance &amp; Bid-Scope Planner Studio — OHQS v1.13.0</title>
+  <meta name="description" content="Offline-first, zero-cookie New Homeowner 90-Day Priority Maintenance &amp; Bid-Scope Planner Studio powered by Open Home Quote Standard (OHQS) v1.13.0 (75 trade packs, 77 municipal permit overlays).">
   <style>
     :root {
       --bg: #f6f8fa;
@@ -158,7 +158,7 @@
   <header>
     <div class="wrap">
       <h1>New Homeowner 90-Day Priority Maintenance &amp; Bid-Scope Planner Studio</h1>
-      <p>Organize your first Days 1–30, Days 31–60, and Days 61–90 move-in priorities across HVAC, Plumbing, Electrical, Roof/Gutters, Insulation, Water Heater, and Exterior/Drainage using Open Home Quote Standard (OHQS) v1.11.2 checklists and municipal permit rules, and export anonymous 3-bid contractor RFP packets (Bidder A / Bidder B / Bidder C).</p>
+      <p>Organize your first Days 1–30, Days 31–60, and Days 61–90 move-in priorities across HVAC, Plumbing, Electrical, Roof/Gutters, Insulation, Water Heater, and Exterior/Drainage using Open Home Quote Standard (OHQS) v1.13.0 checklists and municipal permit rules, and export anonymous 3-bid contractor RFP packets (Bidder A / Bidder B / Bidder C).</p>
       <div class="badges" id="headerBadges"></div>
     </div>
   </header>
@@ -188,7 +188,7 @@
             <select id="stateFilter"></select>
           </div>
           <div>
-            <label for="overlaySelect">Municipal Permit Overlay (75 Published Rules)</label>
+            <label for="overlaySelect">Municipal Permit Overlay (77 Published Rules)</label>
             <select id="overlaySelect"></select>
           </div>
         </div>
@@ -202,7 +202,7 @@
         <h2 style="margin-top:1.15rem;">2. Add 90-Day Maintenance or Repair Scope Item</h2>
         <div class="row">
           <div>
-            <label for="tradeSelect">OHQS v1.11.2 Trade Pack (59 Packs)</label>
+            <label for="tradeSelect">OHQS v1.13.0 Trade Pack (75 Packs)</label>
             <select id="tradeSelect"></select>
           </div>
           <div>
@@ -249,7 +249,7 @@
           <p class="muted" id="queueSummary">0 tasks across 0 trades.</p>
         </div>
         <div class="btn-row no-print" style="margin-top:0;">
-          <button type="button" class="primary" id="printBtn">Print / Save PDF</button>
+          <button type="button" class="primary" id="printBtn">Send to Any Contractor: Print / Save PDF</button>
           <button type="button" id="mdBtn">Download Markdown (.md)</button>
           <button type="button" id="csvBtn">Download CSV (.csv)</button>
           <button type="button" id="jsonBtn">Download JSON (.json)</button>
@@ -273,7 +273,7 @@
         <a href="https://instabids.ai" rel="nofollow noopener noreferrer">InstaBids</a>
       </p>
       <p>Homeowners anywhere in the US can post a job; once you send it, InstaBids finds contractors to bid on it.</p>
-      <p>Code: MIT. Bundled OHQS v1.11.2 schemas &amp; municipal overlays: CC BY 4.0 — InstaBids Labs, Inc. Zero cookies, zero storage, zero network requests.</p>
+      <p>Code: MIT. Bundled OHQS v1.13.0 schemas &amp; municipal overlays: CC BY 4.0 — InstaBids Labs, Inc. Zero cookies, zero storage, zero network requests.</p>
     </div>
   </footer>
 
@@ -362,7 +362,7 @@
         var tradeSel = document.getElementById("tradeSelect");
         clearNode(tradeSel);
         DATA.trades.forEach(function (t) {
-          tradeSel.appendChild(el("option", { value: t.pack_id }, t.pack_id + " (" + t.trade_slug + " · " + t.job_mode + ")"));
+          tradeSel.appendChild(el("option", { value: t.pack_id }, t.pack_id + " (" + t.trade_slug + " · " + (t.complexity_tier || "standard") + " / permit:" + (t.permit_relevance || "conditional") + ")"));
         });
 
         var stateSel = document.getElementById("stateFilter");
