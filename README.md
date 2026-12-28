@@ -2,7 +2,7 @@
 
 **Live Studio:** [instabids.github.io/ohqs-new-homeowner-90-day-scope-planner](https://instabids.github.io/ohqs-new-homeowner-90-day-scope-planner/)
 
-Offline-first, zero-cookie, zero-dependency browser planner helping **new homebuyers** organize their first **Days 1–30, Days 31–60, and Days 61–90** home maintenance and repair priorities across HVAC, Plumbing, Electrical, Roof/Gutters, Insulation, Water Heater, and Exterior/Drainage using **Open Home Quote Standard (OHQS) `v1.16.0`** (`91` published trade packs · `89` live 5-module packs · `77` municipal `.gov` permit overlays across `45` U.S. states + DC / `63` cities), exporting trade-grouped anonymous **3-Bid Contractor RFP Packets** (`Bidder A / Bidder B / Bidder C`) in **Print/PDF, Markdown, CSV, and JSON**.
+Offline-first, zero-cookie, zero-dependency browser planner helping **new homebuyers** organize their first **Days 1–30, Days 31–60, and Days 61–90** home maintenance and repair priorities across HVAC, Plumbing, Electrical, Roof/Gutters, Insulation, Water Heater, and Exterior/Drainage using **Open Home Quote Standard (OHQS) `v1.17.0`** (`95` published trade packs · `93` live 5-module packs · `77` municipal `.gov` permit overlays across `45` U.S. states + DC / `63` cities), exporting trade-grouped anonymous **3-Bid Contractor RFP Packets** (`Bidder A / Bidder B / Bidder C`) in **Print/PDF, Markdown, CSV, and JSON**.
 
 ## Physical Safety & Privacy Boundaries
 
@@ -29,4 +29,4 @@ Homeowners anywhere in the US can post a job; once you send it, InstaBids finds 
 
 ## License
 
-Code: MIT (`LICENSE`). Bundled OHQS `v1.16.0` schema & overlay data: CC BY 4.0 (`DATA-LICENSE.md`). Copyright (c) 2026 InstaBids Labs, Inc.
+Code: MIT (`LICENSE`). Bundled OHQS `v1.17.0` schema & overlay data: CC BY 4.0 (`DATA-LICENSE.md`). Copyright (c) 2026 InstaBids Labs, Inc.
